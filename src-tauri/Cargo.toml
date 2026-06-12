@@ -1,0 +1,22 @@
+[package]
+name = "mintforge"
+version = "0.1.0"
+description = "Generate print-ready 3D wargaming miniatures from reference photos using local GPU AI inference."
+authors = ["Elijah"]
+license = "MIT"
+repository = ""
+edition = "2021"
+rust-version = "1.70"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+tauri = { version = "1.5", features = ["shell-open", "dialog-open", "path-all"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[features]
+# This feature is used for production builds where `devPath` points to the
+# bundled frontend assets; it is enabled by `tauri build`.
+custom-protocol = ["tauri/custom-protocol"]
