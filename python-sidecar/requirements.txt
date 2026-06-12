@@ -1,0 +1,22 @@
+# Mintforge Python sidecar dependencies.
+#
+# NOTE on PyTorch: do NOT rely on the CPU wheel pulled in transitively. The
+# setup script (scripts/setup-windows.ps1) installs the CUDA 12.1 build
+# explicitly via the PyTorch index. Pinning torch here to a CPU build would
+# break GPU inference, so torch is intentionally installed separately.
+
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==2.7.4
+pillow==10.3.0
+huggingface_hub==0.23.4
+numpy==1.26.4
+
+# Mesh handling for export / future boolean part merges.
+trimesh==4.4.1
+
+# --- Installed separately by setup-windows.ps1 (do not uncomment here) ------
+# torch / torchvision   -> CUDA 12.1 build from https://download.pytorch.org/whl/cu121
+# trellis / trellis2    -> installed from the Microsoft GitHub repo with its
+#                          own setup.sh (spconv, flash-attn, nvdiffrast, etc.)
