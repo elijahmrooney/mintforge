@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite
+.vite/
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/binaries/*.exe
+src-tauri/binaries/*.dll
+src-tauri/Cargo.lock
+
+# Python sidecar
+python-sidecar/.venv/
+python-sidecar/venv/
+python-sidecar/__pycache__/
+python-sidecar/*.pyc
+python-sidecar/build/
+python-sidecar/dist/
+python-sidecar/*.spec
+
+# AI model weights are large (~10GB+) and downloaded on first run.
+# Never commit them.
+models/
+*.safetensors
+*.ckpt
+*.bin
+*.glb
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.local
