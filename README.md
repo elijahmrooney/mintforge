@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚓ Mintforge
+# Mintforge
 
 **Turn reference photos into print-ready 3D wargaming miniatures — on your own GPU.**
 
