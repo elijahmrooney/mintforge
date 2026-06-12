@@ -20,9 +20,11 @@ Everything runs on your machine. After the model weights download once
 (~11 GB), Mintforge works fully offline. There is no subscription and no
 per-generation fee.
 
-> A static mockup of the dashboard lives at [`docs/dashboard-mockup.html`](docs/dashboard-mockup.html) —
-> open it in a browser to see the layout, or screenshot it into `docs/` and link
-> the image here once you've run a real build.
+![Mintforge dashboard](docs/dashboard-screenshot.png)
+
+> The dashboard showing an imported Tiger I mesh prepared for a 1:35 resin print.
+> An interactive version of this layout lives at
+> [`docs/dashboard-mockup.html`](docs/dashboard-mockup.html).
 
 ## How it works
 
