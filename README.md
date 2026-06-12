@@ -20,8 +20,9 @@ Everything runs on your machine. After the model weights download once
 (~11 GB), Mintforge works fully offline. There is no subscription and no
 per-generation fee.
 
-> _Screenshots: drop UI captures into `docs/` and link them here once you've
-> run a build._
+> A static mockup of the dashboard lives at [`docs/dashboard-mockup.html`](docs/dashboard-mockup.html) —
+> open it in a browser to see the layout, or screenshot it into `docs/` and link
+> the image here once you've run a real build.
 
 ## How it works
 
